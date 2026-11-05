@@ -1,0 +1,235 @@
+{
+  "input_archives": [
+    {
+      "archive": "rag_s(1).zip",
+      "sha256": "384a0721694f9686b3a9d4bb31be735b3a8af53ddeccbd1e214adf7bbe3215a0"
+    },
+    {
+      "archive": "oai_suprcon_sync-master(2).zip",
+      "sha256": "5cde50d3ad625d27fa9e28236cd5bb4a192d1c76a07c4126e0a3e2bde8983709"
+    },
+    {
+      "archive": "index_manifest_tars-master(2).zip",
+      "sha256": "bde5fb21a2ff1707374f7e4c9d70f20a4550b050f633a6c2736aea2dbc31a9d4"
+    },
+    {
+      "archive": "tar_workers_sync-master(2).zip",
+      "sha256": "84a1c65a64dddf09cace722de504d23d82be17fa8c01399db6ed071e55ea4cc1"
+    },
+    {
+      "archive": "manifest_parser_sync-master(2).zip",
+      "sha256": "76e4d0f11abd28de0d58f6cd313e7b3595de3648aaf7a091369c2aa759dc4b4f"
+    }
+  ],
+  "supplied_source_files": [
+    {
+      "path": "corpus/index_manifest_tars.py",
+      "source_sha256": "53bd621d1c2c7e1353d10498fa3843efaf737126cc023e2b01b06423ff3f6389",
+      "release_sha256": "40ca99ee4452eac3d6c815d7ab6a5877d3acd77f0ae6ec0d6d857b90d9d267d6",
+      "source_archive_path": "index_manifest_tars-master(2)/index_manifest_tars-master/index_manifest_tars.py"
+    },
+    {
+      "path": "corpus/manifest_parser_sync.py",
+      "source_sha256": "d8bb5d8f44ea5c8eeed7ea2a7d8235704c49163a26fb7ab9437340a28f197bfc",
+      "release_sha256": "27c82d70bc4c55cd6a4955f35a2626b8a4c349755fa2f5cf8633f41d3630fcdb",
+      "source_archive_path": "manifest_parser_sync-master(2)/manifest_parser_sync-master/manifest_parser_sync.py"
+    },
+    {
+      "path": "corpus/oai_suprcon_sync.py",
+      "source_sha256": "41e300be16e8f7e5d9956e5a1e667cbad64d5d9a9d11ba43cfa5a53843b63f41",
+      "release_sha256": "62c4b4fa12d0c3bdee237b1d3f1fe72832d0b3d6d9cf0f0f056f52478332e266",
+      "source_archive_path": "oai_suprcon_sync-master(2)/oai_suprcon_sync-master/oai_suprcon_sync.py"
+    },
+    {
+      "path": "corpus/tar_workers_sync.py",
+      "source_sha256": "39906de92e4b9d64ddc05f81313f8d64f722065935648d81e5d3dc0a32130671",
+      "release_sha256": "4cfbac45c648c98e96fc7b8a2ef506976417f9af18e0ab869035f2042a54d0f0",
+      "source_archive_path": "tar_workers_sync-master(2)/tar_workers_sync-master/tar_workers_sync.py"
+    },
+    {
+      "path": "import_text_corpus.py",
+      "source_sha256": "f3f4516cf36f1a6c78c3eea44028e23c0d24c7a347670edaba2ffc22f79e1a0d",
+      "release_sha256": "bc92e72eb89f3984ab88f6edf367f95dee2ac4b530c3550c70bb1d597bf6bdeb",
+      "source_archive_path": "rag_s(1)/rag_corp/import_text_corpus.py"
+    },
+    {
+      "path": "orchestrator.py",
+      "source_sha256": "253e92150efae2d151db7365073bcf86f73b7a5b37e775e9a9d19e19bdebf0d3",
+      "release_sha256": "90cc471626a79273064f1d0c1fb65de17af9773602359c48157f23fde3c4d31a",
+      "source_archive_path": "rag_s(1)/rag_corp/orchestrator.py"
+    },
+    {
+      "path": "rag_api.py",
+      "source_sha256": "679e51ca7a83c2b74c5a804d8650f64c12379c1fd2c3e9e497c98aa91019d92d",
+      "release_sha256": "a30881120d4393f68404a82e1d31325cf26267e015352a298e46a216e0c3849b",
+      "source_archive_path": "rag_s(1)/rag_corp/rag_api.py"
+    },
+    {
+      "path": "search.py",
+      "source_sha256": "ac0831ac6d573d3ec53de3f7c0822eaf95744a26238cede50b61a4f1dc4ec71d",
+      "release_sha256": "2626147e32be4a7657efaa733b09b13f07de9a0c2eeb9610cb1b9325e4f0852d",
+      "source_archive_path": "rag_s(1)/rag_corp/search.py"
+    },
+    {
+      "path": "supercond_extractor/extractors/article_type.py",
+      "source_sha256": "a724515ae949cc3ae09eec3932e57bdffd2b56ed1a8bebaf9faec28ae8b036a5",
+      "release_sha256": "caa7099099c21fd7832ba946720569fca246c0f396e6128c4f10a86896651539",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/extractors/article_type.py"
+    },
+    {
+      "path": "supercond_extractor/extractors/debye.py",
+      "source_sha256": "2657e8c529e971f10f7f9c4b995d5ff7c35437bd2e0b7ef0f433d56799054a8f",
+      "release_sha256": "ddaefe45fcfcd0cb7d2488d42c6599d9cda9a4eaf1356fd065a4687ed38158db",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/extractors/debye.py"
+    },
+    {
+      "path": "supercond_extractor/extractors/dimensionality.py",
+      "source_sha256": "d05f745e7a51d5a12d438622c6b53ad7bed0d689c9b1298eb579b9e360db788a",
+      "release_sha256": "f4c115c20b717dce8e8139c4e94782b19dd4c6e0fc83311a863ae7fc31132efe",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/extractors/dimensionality.py"
+    },
+    {
+      "path": "supercond_extractor/extractors/filters.py",
+      "source_sha256": "467fb9771bd11ea8c1f84b1b2ed2552b35a0f0f52f6b7d224293d84af2f168e9",
+      "release_sha256": "f8956e1f6a9e4047ec1f1af5c1338760bae3ab9047cbac55030696717404fac1",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/extractors/filters.py"
+    },
+    {
+      "path": "supercond_extractor/extractors/formula_postprocess.py",
+      "source_sha256": "9d6467338b8ddffdbb18728b249e473169c41a85155d0853890620a4143c9df5",
+      "release_sha256": "3db5fe8e909fe40dcad105d5b687dcae80505323e6efe74771acc24bf4281347",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/extractors/formula_postprocess.py"
+    },
+    {
+      "path": "supercond_extractor/extractors/material.py",
+      "source_sha256": "2535eb5408e5a7e9100f2f52eea592074d031608dec9c9780d931ce7a26fd00b",
+      "release_sha256": "43f810c0a103005ecf35486f78d5da777ead489841309224b7c7275117267029",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/extractors/material.py"
+    },
+    {
+      "path": "supercond_extractor/extractors/temperature.py",
+      "source_sha256": "27069b86c27b0a0c680481be9fa0353676700616d0c7b6661ec275fba837f2de",
+      "release_sha256": "2d7b171efc99259c36e98be7a732d0e92dc1e9b710b909cb420cd890688ce83c",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/extractors/temperature.py"
+    },
+    {
+      "path": "supercond_extractor/extractors/unconventional.py",
+      "source_sha256": "b658393dbb455763d72b0910bb45787de65e821053efdf4a433d5ba1893c5b53",
+      "release_sha256": "e3aa3af77f71442c4a3914643a60bf64d63b67db185f1e3f07e924b67ddf0199",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/extractors/unconventional.py"
+    },
+    {
+      "path": "supercond_extractor/models.py",
+      "source_sha256": "9b4225e1b0473650d6da15dae99fc6522d96379d1161e3e7ab48ecbf288f035a",
+      "release_sha256": "75688c9d9e87c3c4290734d6135c97dd47e1ff498a5d64c38464708eeb6325f4",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/models.py"
+    },
+    {
+      "path": "supercond_extractor/normalize.py",
+      "source_sha256": "5cfd7c3f7b24cb4876d2e080ee717633d3fa00524d97cd15988e83e4fa968332",
+      "release_sha256": "18583dfdb97ff790477e075a6b99047dbc31969b5f1d02d145d179db5c1bd1fd",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/normalize.py"
+    },
+    {
+      "path": "supercond_extractor/pdf/pdf_error_log.py",
+      "source_sha256": "03bac68c94d1882ee2150399d67b6009ecaf56e14b2935b67d6f856e0368a32d",
+      "release_sha256": "1059788832108990144eee3aa2d171f68665760d68794d4ea91cc33c074b847f",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/pdf/pdf_error_log.py"
+    },
+    {
+      "path": "supercond_extractor/pdf/pdf_parse_errors.py",
+      "source_sha256": "b85b36f72cf9e8c1fa1b9df3c27a13758b408fd5b79f084bb95fe0ac369ce897",
+      "release_sha256": "67df14dbf713795a5776d943c1d1d7321df0d8e42beccff80cb6d620d1197d8e",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/pdf/pdf_parse_errors.py"
+    },
+    {
+      "path": "supercond_extractor/pdf/pdf_to_text.py",
+      "source_sha256": "29bd1e1e2dd876cf1ebe63c6ad277e95b8f0b5fbf94f5c1ba71fc1de1a6938f0",
+      "release_sha256": "9b0a5ec17f87fdf9a48635704cf7588788f5fc1319b2954c8cbff958af582c20",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/pdf/pdf_to_text.py"
+    },
+    {
+      "path": "supercond_extractor/pipeline.py",
+      "source_sha256": "941dcf2f4e1da4492e5613c16ecc4b554626b6e4eaad599aa473d3404e36f31c",
+      "release_sha256": "a2e305d0b62057371f3acc99aa9c64689e6be71e2684212064b3c1122615ff63",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/pipeline.py"
+    },
+    {
+      "path": "supercond_extractor/rag/answer_context.py",
+      "source_sha256": "ed6a872d78d32831d74c56361bc9a97d81bec87c50cb07fa5b127a689b0adfb3",
+      "release_sha256": "9203ecbdb5906746b53aabefc08492f248250e8c29db2f8dd52d8b67669d055d",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/answer_context.py"
+    },
+    {
+      "path": "supercond_extractor/rag/chunker.py",
+      "source_sha256": "e40353ad5a469cd2e5716336065bb595a7b07600d757e7a70a15322a70cda6dc",
+      "release_sha256": "44f36a65aefed9a0bbe43863721b3c81354ced2c67bc2928200f8233579b6f76",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/chunker.py"
+    },
+    {
+      "path": "supercond_extractor/rag/embeddings.py",
+      "source_sha256": "ed375f3df2d3539b2ba5cc3eea3c6a5eb143a541830aa9309450ad7f4312421a",
+      "release_sha256": "a7c99147603e744891800ef02067a7bb21ab9e73742a6fce1552f089c1e9819e",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/embeddings.py"
+    },
+    {
+      "path": "supercond_extractor/rag/generic_documents.py",
+      "source_sha256": "edb1f0af0d7d9b1e8b47597809955911990b88cf47f17747fe875457a7eda229",
+      "release_sha256": "2e4a6928f076f2ba68ad564c3591216d1fea62f5f49851c39141255d405f6ece",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/generic_documents.py"
+    },
+    {
+      "path": "supercond_extractor/rag/indexer.py",
+      "source_sha256": "36816ff8673b4a58d3f9220257ddba72348473d9041674d2c6a69bf0dbf6c70f",
+      "release_sha256": "78e16cdb669c0c6bb5d585834245537dbde45eee6455effb6e25be78fe8e7413",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/indexer.py"
+    },
+    {
+      "path": "supercond_extractor/rag/materials.py",
+      "source_sha256": "db5c7fe602c05aaf4642812ee8829653e30fba1f3c5e0289e31c87aca64c12e3",
+      "release_sha256": "b1f914086ec5e92bf02fac16f714e3a4c70fa45c30d1de7743059b5a838fd845",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/materials.py"
+    },
+    {
+      "path": "supercond_extractor/rag/query_parser.py",
+      "source_sha256": "d14cfbe883111abb3a46c18ab5b9a783e43f3a573a80b3b7336f1efe55de4397",
+      "release_sha256": "2ec08c24511b59a78d3814d817e4880b516fdf15321b56c9d70c465431354624",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/query_parser.py"
+    },
+    {
+      "path": "supercond_extractor/rag/retrieval.py",
+      "source_sha256": "b2b0a852f20149ff8a0b5ca55ff79ca89da4721742e0b32034935c913e419fa9",
+      "release_sha256": "7391c7d81393fdf2bf793c685296a99779b2810195be3c5a71e9dded5ac3f804",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/retrieval.py"
+    },
+    {
+      "path": "supercond_extractor/rag/search_utils.py",
+      "source_sha256": "8c3ed8c81c08d8d16f041040bbb4dc86b7b1001dc5a5ee2533b4a40c9da703c2",
+      "release_sha256": "48bb5e2b4a3455a7963030a2c16a0e98a4246d1108d492ab34e62bd1602ffbe2",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/rag/search_utils.py"
+    },
+    {
+      "path": "supercond_extractor/storage/postgres_storage.py",
+      "source_sha256": "fbf5611ab84e4cbbf574470bd4fd849de091b0be0340d5388fb6ceea667d7415",
+      "release_sha256": "00de118b353900a2af10061dfa9a9cd39f86326b64acddb176bf4cf266eb8480",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/storage/postgres_storage.py"
+    },
+    {
+      "path": "supercond_extractor/storage/rag_storage.py",
+      "source_sha256": "26328fd284041a8a206d877ad6d4370e12d766180ec21b7ba4a98612f4fc2b0a",
+      "release_sha256": "d91ceb04acfac4aabed239932b1e9ad02582f1fbb4d2e0da0c1fb0978fb55c90",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/storage/rag_storage.py"
+    },
+    {
+      "path": "supercond_extractor/storage/s3_storage.py",
+      "source_sha256": "94c1ee8d84fda56305072c99ef6c558bab91ed2f05a5399d07d1840964c295be",
+      "release_sha256": "b64a785ea254911cce67f39a4a2dba89a7bda62511a8e705d116c29da2b57411",
+      "source_archive_path": "rag_s(1)/rag_corp/supercond_extractor/storage/s3_storage.py"
+    }
+  ],
+  "note": "Archive SHA-256 identifies the supplied snapshots, not an upstream Git commit. Original archives are not redistributed.",
+  "excluded_in_0_2_0": {
+    "inactive_temperature_alternative": "Not imported by the active pipeline."
+  },
+  "release_version": "0.2.0"
+}

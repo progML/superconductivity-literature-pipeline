@@ -1,0 +1,13 @@
+include README.md LICENSE CITATION.cff CHANGELOG.md requirements-review.in requirements-review.lock compose.yaml Makefile
+recursive-include docs *.md
+recursive-include sql *.sql
+recursive-include configs *.example
+recursive-include data *.md *.json
+recursive-include examples *.txt *.md
+recursive-include provenance *.json *.md *.sha256
+recursive-include tests *.py
+recursive-include web *.json *.jsx *.html *.css *.svg *.md *.example
+prune data/local
+prune results/local
+prune web/node_modules
+prune web/dist

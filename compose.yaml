@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.1-pg17
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-supercond}
+      POSTGRES_USER: ${PGUSER:-supercond}
+      POSTGRES_PASSWORD: ${PGPASSWORD:?Set PGPASSWORD in .env before starting PostgreSQL}
+    ports:
+      - "127.0.0.1:${PGPORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql/001_pipeline_schema.sql:/docker-entrypoint-initdb.d/001_pipeline_schema.sql:ro
+      - ./sql/generic_rag_schema.sql:/docker-entrypoint-initdb.d/002_generic_rag_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+volumes:
+  pgdata:

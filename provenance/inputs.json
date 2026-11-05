@@ -1,0 +1,13 @@
+{
+  "context_documents": [
+    {
+      "name": "resRag.docx",
+      "sha256": "a624bc55279fb5c80c1c13fe4aa8fd64edd618f88dc3a82f8d00ce2d27b90ce8"
+    },
+    {
+      "name": "superconductors_materials (1)(1).pdf",
+      "sha256": "4d126ce56679d03fa63712bb9a946f282cd0d4504807d351d749c56227ec4999"
+    }
+  ],
+  "redistributed": false
+}

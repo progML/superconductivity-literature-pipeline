@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "Positive-subset extraction prediction and expert judgments",
+  "required": [
+    "record_id",
+    "system",
+    "tc_K",
+    "material_ok",
+    "link_ok"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tc_K": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "material_ok": {
+      "type": "boolean"
+    },
+    "link_ok": {
+      "type": "boolean"
+    },
+    "material_prediction": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

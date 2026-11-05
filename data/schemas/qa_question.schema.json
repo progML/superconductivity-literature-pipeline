@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "QA benchmark row; newly documented release contract",
+  "required": [
+    "question_id",
+    "question",
+    "reference_answer",
+    "question_type",
+    "supporting_arxiv_ids",
+    "evidence_spans"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reference_answer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "question_type": {
+      "enum": [
+        "tc_lookup",
+        "material_property",
+        "source_grounding",
+        "threshold_group",
+        "comparison",
+        "open_evidence"
+      ]
+    },
+    "supporting_arxiv_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evidence_spans": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "arxiv_id",
+          "text"
+        ],
+        "properties": {
+          "arxiv_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

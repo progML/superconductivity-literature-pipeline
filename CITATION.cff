@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript. Final publication metadata was not supplied and should be updated after publication."
+type: software
+title: "Domain-aware superconductivity literature pipeline companion source"
+version: 0.2.0
+abstract: "Source for arXiv corpus construction, PDF processing, domain-aware material and critical-temperature extraction, structured storage, and metadata-aware dense retrieval. Historical benchmark artifacts are not included."
+authors:
+  - family-names: Iorsh
+    given-names: Ivan
+    affiliation: ITMO University
+  - family-names: Kapitonov
+    given-names: Aleksandr
+    affiliation: New Uzbekistan University
+  - family-names: Filianin
+    given-names: Ivan
+    affiliation: New Uzbekistan University
+  - family-names: Lesonen
+    given-names: Matvey
+    affiliation: ITMO University
+  - family-names: Chizhov
+    given-names: Nikita
+    affiliation: ITMO University
+preferred-citation:
+  type: unpublished
+  title: "A Domain-Aware Pipeline for Structured Extraction and Retrieval-Augmented Question Answering over arXiv Superconductivity Literature"
+  authors:
+    - family-names: Iorsh
+      given-names: Ivan
+    - family-names: Kapitonov
+      given-names: Aleksandr
+    - family-names: Filianin
+      given-names: Ivan
+    - family-names: Lesonen
+      given-names: Matvey
+    - family-names: Chizhov
+      given-names: Nikita
+  notes: "Associated manuscript; final publication identifiers are not included in this source release."

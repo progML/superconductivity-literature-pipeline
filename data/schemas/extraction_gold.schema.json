@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "Extraction gold record; newly documented release contract",
+  "required": [
+    "record_id",
+    "arxiv_id",
+    "material_gold",
+    "tc_gold",
+    "link_ok",
+    "notes"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "arxiv_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "material_gold": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tc_gold": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "link_ok": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    },
+    "primary_positive": {
+      "type": "boolean"
+    },
+    "hard_case": {
+      "type": "boolean"
+    },
+    "error_classes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "T1",
+          "T2",
+          "T3"
+        ]
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": true
+}

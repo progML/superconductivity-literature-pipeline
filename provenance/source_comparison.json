@@ -1,0 +1,142 @@
+{
+  "comparison": "Python AST ignoring comments and module/function/class docstrings; changes documented in provenance/README.md",
+  "release_version": "0.2.0",
+  "modules": [
+    {
+      "module": "corpus/index_manifest_tars.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "corpus/manifest_parser_sync.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "corpus/oai_suprcon_sync.py",
+      "executable_ast_equal_ignoring_docstrings": false
+    },
+    {
+      "module": "corpus/tar_workers_sync.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "import_text_corpus.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "orchestrator.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "rag_api.py",
+      "executable_ast_equal_ignoring_docstrings": false
+    },
+    {
+      "module": "search.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/extractors/article_type.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/extractors/debye.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/extractors/dimensionality.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/extractors/filters.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/extractors/formula_postprocess.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/extractors/material.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/extractors/temperature.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/extractors/unconventional.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/models.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/normalize.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/pdf/pdf_error_log.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/pdf/pdf_parse_errors.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/pdf/pdf_to_text.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/pipeline.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/rag/answer_context.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/rag/chunker.py",
+      "executable_ast_equal_ignoring_docstrings": false
+    },
+    {
+      "module": "supercond_extractor/rag/embeddings.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/rag/generic_documents.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/rag/indexer.py",
+      "executable_ast_equal_ignoring_docstrings": false
+    },
+    {
+      "module": "supercond_extractor/rag/materials.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/rag/query_parser.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/rag/retrieval.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/rag/search_utils.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/storage/postgres_storage.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/storage/rag_storage.py",
+      "executable_ast_equal_ignoring_docstrings": true
+    },
+    {
+      "module": "supercond_extractor/storage/s3_storage.py",
+      "executable_ast_equal_ignoring_docstrings": false
+    }
+  ]
+}

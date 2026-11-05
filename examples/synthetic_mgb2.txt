@@ -1,0 +1,6 @@
+<TITLE>Experimental superconductivity in MgB2</TITLE>
+Abstract
+This is a synthetic software fixture, not a scientific publication or benchmark record.
+We experimentally measured the resistivity of a bulk MgB2 sample. MgB2 shows a superconducting transition at Tc = 39 K.
+The superconducting critical temperature of MgB2 is 39 K. The magnetic susceptibility confirms the superconducting transition.
+The Debye temperature inferred for this synthetic sample is 750 K; this is not its superconducting critical temperature.

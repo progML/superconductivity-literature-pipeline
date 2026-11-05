@@ -1,0 +1,15 @@
+# Direct versions actually used for artifact preparation, excluding model-backed RAG.
+PyMuPDF==1.26.6
+tqdm==4.70.1
+requests==2.34.2
+psycopg2-binary==2.9.13
+boto3==1.43.124
+numpy==2.3.5
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+pytest==9.2.0
+httpx==0.28.1
+jsonschema==4.26.0
+pglast==8.7
+ruff==0.17.3
+build==1.6.1

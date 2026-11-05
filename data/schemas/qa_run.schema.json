@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "Ranked output and manual answer judgments",
+  "required": [
+    "question_id",
+    "system",
+    "retrieved_chunks",
+    "context_chunks",
+    "answer",
+    "abstained"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retrieved_chunks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "arxiv_id",
+          "chunk_index",
+          "text"
+        ],
+        "properties": {
+          "arxiv_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "chunk_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "context_chunks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "arxiv_id",
+          "chunk_index",
+          "text"
+        ],
+        "properties": {
+          "arxiv_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "chunk_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "answer": {
+      "type": "string"
+    },
+    "abstained": {
+      "type": "boolean"
+    },
+    "answer_correct": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "grounded": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "run_metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

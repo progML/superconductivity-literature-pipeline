@@ -1,0 +1,33 @@
+{
+  "release_version": "0.2.0",
+  "checked_on": "2026-11-05",
+  "python": "3.12.14",
+  "node": "24.22.1",
+  "npm": "11.9.0",
+  "unit_and_contract_tests": {
+    "passed": 38,
+    "skipped": 1,
+    "skip_reason": "Live PostgreSQL/pgvector not configured",
+    "warning": "Starlette TestClient/httpx deprecation"
+  },
+  "ruff_error_checks": "passed",
+  "minimal_core_installation": "passed",
+  "local_extraction_smoke": "passed",
+  "core_environment_check": "passed",
+  "console_help_entry_points": 9,
+  "frontend_install_and_build": "passed",
+  "json_schema_structure": "passed",
+  "cff_1_2_validation": "passed",
+  "imported_python_modules": 34,
+  "unchanged_executable_ast_modules": 29,
+  "not_executed": [
+    "Live PostgreSQL/pgvector integration",
+    "S3/arXiv acquisition",
+    "E5 model inference",
+    "Ollama generation",
+    "Historical manuscript experiments",
+    "GitHub-hosted CI"
+  ],
+  "scientific_results_reproduced": false,
+  "source_distribution_and_wheel": "passed"
+}
