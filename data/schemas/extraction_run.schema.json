@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Raw full/regex experiment output before independent linkage review",
+  "type": "object",
+  "required": ["prediction_id", "experiment_id", "output_sha256", "record_id", "arxiv_id", "system", "input_sha256", "material", "tc_K", "payload", "link_ok"],
+  "properties": {
+    "prediction_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "experiment_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "output_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "record_id": {"type": "string", "minLength": 1},
+    "arxiv_id": {"type": "string", "minLength": 1},
+    "system": {"enum": ["full", "regex"]},
+    "material": {"type": "array", "items": {"type": "string"}},
+    "tc_K": {"type": ["number", "null"], "minimum": 0},
+    "tc_evidence": {"type": ["string", "null"]},
+    "link_ok": {"type": "null"},
+    "payload": {"type": "object"},
+    "pdf_warnings": {"type": "array"}
+  },
+  "additionalProperties": true
+}

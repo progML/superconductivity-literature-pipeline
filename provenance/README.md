@@ -22,6 +22,8 @@ English module contracts and the module guide document the components. Original 
 
 The English inspection API, local extraction CLI, environment checker, replay scorers, median-comparison helper, packaging, schema consolidation and tests are release utilities. The English inspection prompt is newly versioned here and is not asserted to be the historical evaluation prompt. These changes do not claim that manuscript metrics were regenerated.
 
+Version 0.3.0 adds `experiments/` and `configs/evaluation.json` as new implementations of the declared evaluation protocol. The BM25 tokenizer, RRF/metadata settings, context limits, JSON answer format, seed and regex details are explicit new defaults. They are not recovered original experiment settings. The original extraction modules and interactive retrieval remain unchanged. `evaluation_addendum.json` records the upstream base commit and the scope of this addition.
+
 ## Excluded files
 
 Generated frontend dependencies/builds, IDE state, local environment values and operational logs are excluded. An inactive alternative temperature extractor was omitted from the final source release because the active pipeline does not import it. Empty data templates and transcribed manuscript-result files were removed; scientific data availability is stated explicitly instead.

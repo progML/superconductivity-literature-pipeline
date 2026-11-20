@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Saved question embedding matched to the passage encoder",
+  "type": "object",
+  "required": ["question_id", "embedding_model", "embedding"],
+  "properties": {
+    "question_id": {"type": "string", "minLength": 1},
+    "embedding_model": {"type": "string", "minLength": 1},
+    "embedding_revision": {"type": ["string", "null"]},
+    "embedding": {"type": "array", "minItems": 1, "items": {"type": "number"}}
+  },
+  "additionalProperties": true
+}

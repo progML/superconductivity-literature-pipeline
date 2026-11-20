@@ -231,5 +231,5 @@
   "excluded_in_0_2_0": {
     "inactive_temperature_alternative": "Not imported by the active pipeline."
   },
-  "release_version": "0.2.0"
+  "release_version": "0.3.0"
 }

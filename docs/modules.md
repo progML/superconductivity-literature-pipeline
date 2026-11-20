@@ -45,6 +45,13 @@ The table documents all active Python components. Original extraction and retrie
 | [`tools/score_extraction.py`](../tools/score_extraction.py) | Score expert-audited extraction predictions on a positive material subset. | `score`, `main` |
 | [`tools/score_qa.py`](../tools/score_qa.py) | Replay source, evidence, and manually judged answer metrics from JSONL. | `read_jsonl`, `compact`, `span_present`, `mean`, `score`, `main` |
 | [`tools/screen_materials.py`](../tools/screen_materials.py) | Compare expert-aligned theoretical values with median experimental Tc. | `positive_number`, `screen`, `main` |
+| [`experiments/common.py`](../experiments/common.py) | Strict QA100/gold59 input checks, case-preserving material normalization, canonical hashes and run identities. | `load_questions`, `load_gold`, `formula_key`, `source_state`, `prepare_run` |
+| [`experiments/snapshot.py`](../experiments/snapshot.py) | Freeze one shared JSONL/PostgreSQL corpus into disk-backed FTS5 and normalized vector arrays with checksums. | `build_snapshot`, `from_jsonl`, `from_postgres`, `main` |
+| [`experiments/retrieval.py`](../experiments/retrieval.py) | BM25, exact cosine, equal-weight RRF and query-inferred metadata comparison; shared source diversity and stable tie breaks. | `RetrievalConfig`, `FrozenCorpus`, `reciprocal_rank_fusion`, `metadata_checks`, `retrieve_all` |
+| [`experiments/generation.py`](../experiments/generation.py) | Common English prompt/context budget, fixed Qwen options, strict JSON output, model-digest checks and raw request/response preservation. | `GenerationConfig`, `build_context`, `OllamaGenerator` |
+| [`experiments/run_qa.py`](../experiments/run_qa.py) | Execute four systems per question, preserve actual query vectors, audit gold coverage, hash and resume valid outputs. | `load_config`, `input_audit`, `query_embeddings`, `run`, `main` |
+| [`experiments/run_extraction.py`](../experiments/run_extraction.py) | Run the unchanged full extraction pipeline and declared context-free regex baseline on the same document assets. | `regex_extract`, `asset_path`, `run`, `main` |
+| [`experiments/evaluate.py`](../experiments/evaluate.py) | Export hash-bound expert review CSVs and calculate JSON/Markdown metrics with explicit pending judgments/denominators. | `qa_review`, `qa_metrics`, `extraction_review`, `extraction_metrics`, `main` |
 
 ## Extraction payload
 

@@ -1,5 +1,13 @@
 # Change log
 
+## 0.3.0
+
+Added new, explicitly declared evaluation drivers: one frozen corpus shared by BM25, exact dense search, equal-weight RRF hybrid and hybrid with query-inferred metadata; 100-question generation with one fixed Qwen model/options/prompt; and full extraction versus a context-free regex baseline on gold59. Exported runs bind source/configuration/data/model hashes, actual prompts and contexts, raw answers and per-prediction IDs. Resumption rejects changed inputs and edited outputs.
+
+Added expert review CSVs and calculated JSON/Markdown tables. Source recall, any-source hit rate, groundedness denominators, null Tc, first-selected material matching, approved aliases and the 8 K tolerance are explicit. Missing expert grounding/linkage labels remain pending. Real benchmark composition and primary-set counts are checked; fixtures are labeled separately. These are new implementations and do not establish reproduction of the original article tables. No extraction selection rule was changed or fitted to article results.
+
+Restored files absent from the first browser upload: `.gitignore`, the GitHub workflow and `web/.env.example`. Added protocol, second-commit and validation instructions.
+
 ## 0.2.0
 
 Prepared the consolidated source release with a concise English README, complete module documentation, explicit data availability and GitHub publication instructions. Removed empty data templates, copied manuscript-result tables and an inactive temperature implementation. No experimental observations or benchmark results were invented.

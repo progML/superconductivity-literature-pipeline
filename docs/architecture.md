@@ -18,7 +18,7 @@ flowchart TD
     J --> L["Evidence context and local generation"]
 ```
 
-This diagram describes the supplied code. The paper's lexical+dense experimental retrieval variants require separate, unprovided benchmark runners.
+This diagram describes the supplied production code. The separate [experiment package](experiments.md) freezes its chunk index and compares lexical, dense and two hybrid variants with a common generation interface. These drivers were added in 0.3.0 and are not recovered historical runners.
 
 ## Stage contracts
 
@@ -33,6 +33,7 @@ This diagram describes the supplied code. The paper's lexical+dense experimental
 | Open question retrieval | Question embedding and inferred constraints | Ranked source chunks, filter diagnostics and fallback flag | Existing index; no new scientific result is persisted automatically |
 | Structured query | Temperature/dimensionality condition | Deterministic material/source list in the original API | Existing publication JSONB |
 | Generation | Source-grouped context | Answer with source labels | Returned response; historical run logs must be exported separately |
+| Controlled evaluation | Frozen chunks/vectors, annotated questions/materials and expert judgments | New rankings/predictions, review forms and calculated tables | Hash-bound manifests and append-only run ledgers under a chosen output directory |
 
 ## Identifier conventions
 

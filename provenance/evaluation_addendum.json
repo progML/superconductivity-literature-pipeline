@@ -1,0 +1,70 @@
+{
+  "release_version": "0.3.0",
+  "prepared_on": "2026-11-19",
+  "repository": "https://github.com/progML/superconductivity-literature-pipeline",
+  "upstream_base_commit": "0aafd33a0da134cca97c57d076f6df99e806f506",
+  "upstream_branch": "master",
+  "implementation_origin": "New evaluation implementation added during source-artifact preparation; not recovered historical experiment code.",
+  "protocol": "supercond-evaluation-v1",
+  "new_modules": [
+    "experiments/__init__.py",
+    "experiments/common.py",
+    "experiments/evaluate.py",
+    "experiments/generation.py",
+    "experiments/retrieval.py",
+    "experiments/run_extraction.py",
+    "experiments/run_qa.py",
+    "experiments/snapshot.py"
+  ],
+  "systems": [
+    "bm25",
+    "dense",
+    "hybrid",
+    "hybrid_fields"
+  ],
+  "generation": {
+    "model_tag": "qwen2.5:7b-instruct",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "seed": 42
+  },
+  "newly_declared_choices": [
+    "SQLite FTS5 Unicode61 BM25",
+    "Exact cosine dense scans",
+    "Equal-weight RRF with k=60",
+    "100 candidates per child ranking",
+    "Query-inferred metadata constraints and fallback/relative boost",
+    "Shared raw-passage context and character budgets",
+    "Structured JSON answers and explicit abstentions",
+    "Context-free regex pattern priorities",
+    "Portable source/span recall and independent expert review contracts"
+  ],
+  "historical_artifacts_not_supplied": [
+    "QA100 annotations and expert judgments",
+    "Gold59 annotations, aliases, primary/hard-case membership and source assets",
+    "Frozen corpus/chunks/vectors and encoder revision",
+    "Original evaluation prompt, fusion parameters and model digest",
+    "Historical predictions and baseline/ablation drivers"
+  ],
+  "original_extraction_modules_changed": false,
+  "parameters_fitted_to_manuscript_results": false,
+  "implemented_extraction_comparison": [
+    "full",
+    "regex"
+  ],
+  "not_implemented_in_this_addition": [
+    "no-filter ablation",
+    "no-binding ablation",
+    "Table8 hard-case rejection and error taxonomy",
+    "independent screening study data"
+  ],
+  "files_missing_from_first_upload_restored": [
+    ".gitignore",
+    ".github/workflows/ci.yml",
+    "web/.env.example"
+  ],
+  "real_scientific_evaluation_executed": false,
+  "historical_tables_reproduced": false
+}

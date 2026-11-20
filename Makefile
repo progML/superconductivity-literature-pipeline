@@ -1,7 +1,7 @@
 .PHONY: install test smoke check-environment web
 
 install:
-	python -m pip install -e '.[corpus,rag,api,dev]'
+	python -m pip install -e '.[corpus,rag,api,evaluation,dev]'
 
 test:
 	python -m pytest -q

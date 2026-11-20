@@ -1,33 +1,57 @@
 {
-  "release_version": "0.2.0",
-  "checked_on": "2026-11-05",
+  "release_version": "0.3.0",
+  "checked_on": "2026-11-19",
+  "upstream_base_commit": "0aafd33a0da134cca97c57d076f6df99e806f506",
   "python": "3.12.14",
-  "node": "24.22.1",
+  "node": "24.22.3",
   "npm": "11.9.0",
   "unit_and_contract_tests": {
-    "passed": 38,
-    "skipped": 1,
-    "skip_reason": "Live PostgreSQL/pgvector not configured",
+    "passed": 69,
+    "failed": 0,
+    "skipped": 0,
     "warning": "Starlette TestClient/httpx deprecation"
   },
+  "live_database": {
+    "status": "passed",
+    "postgresql": "16.2",
+    "pgvector": "0.6.2",
+    "provisioning": "pgserver 0.1.4 bundled binaries; TCP loopback; disposable database",
+    "configured_ci_versions": {
+      "postgresql": "17",
+      "pgvector": "0.8.1"
+    },
+    "exact_ci_image_executed_locally": false
+  },
+  "experiment_statement_coverage": {
+    "covered": 839,
+    "total": 938,
+    "percent": 89.4456,
+    "tool": "pytest-cov 6.0.0"
+  },
+  "generation_integration": "local synthetic HTTP fixture only; no Qwen inference",
   "ruff_error_checks": "passed",
-  "minimal_core_installation": "passed",
+  "byte_compilation": "passed",
+  "locked_dependencies": "passed",
+  "minimal_core_wheel_installation": "passed",
   "local_extraction_smoke": "passed",
   "core_environment_check": "passed",
-  "console_help_entry_points": 9,
+  "console_help_entry_points": 13,
+  "installed_wheel_source_comparison": "passed",
   "frontend_install_and_build": "passed",
+  "json_schema_count": 7,
   "json_schema_structure": "passed",
   "cff_1_2_validation": "passed",
+  "source_distribution_and_wheel": "passed",
   "imported_python_modules": 34,
   "unchanged_executable_ast_modules": 29,
   "not_executed": [
-    "Live PostgreSQL/pgvector integration",
+    "Real QA100 and gold59 scientific evaluation",
+    "Real E5 inference",
+    "Real Qwen/Ollama inference",
     "S3/arXiv acquisition",
-    "E5 model inference",
-    "Ollama generation",
     "Historical manuscript experiments",
+    "Exact PostgreSQL17/pgvector0.8.1 container locally",
     "GitHub-hosted CI"
   ],
-  "scientific_results_reproduced": false,
-  "source_distribution_and_wheel": "passed"
+  "scientific_results_reproduced": false
 }

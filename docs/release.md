@@ -1,4 +1,6 @@
-# Publishing the source repository
+# Updating and publishing the repository
+
+The existing repository is [progML/superconductivity-literature-pipeline](https://github.com/progML/superconductivity-literature-pipeline). The 0.3.0 update was prepared against commit `0aafd33` on `master`. Preserve this first source-release commit and add the evaluation work as a second commit. A patch or update archive changes local files; it does not itself publish to GitHub.
 
 ## Repository metadata
 
@@ -6,35 +8,61 @@ Name: `superconductivity-literature-pipeline`
 
 Description:
 
-> Research code for arXiv superconductivity corpus construction, domain-aware material and critical-temperature extraction, and metadata-aware retrieval-augmented question answering.
+> Research pipeline for superconductivity literature: corpus construction, material–Tc extraction, and controlled retrieval and QA evaluation with BM25, dense and hybrid search.
 
-Suggested topics: `superconductivity`, `materials-informatics`, `information-extraction`, `rag`, `arxiv`, `pgvector`, `scientific-literature`, `python`.
+Suggested topics: `superconductivity`, `materials-informatics`, `information-extraction`, `rag`, `arxiv`, `pgvector`, `scientific-literature`, `python`, `bm25`, `evaluation`.
 
-The description states implementation capabilities without claiming a reproduced benchmark or a particular acceptance/publication status.
+The description states implemented capabilities without claiming reproduced historical tables or a particular acceptance/publication status.
 
-## Browser upload
+## Apply the update with Git
 
-1. Open [GitHub's new repository form](https://github.com/new), choose the intended owner, and enter the name and description.
-2. Select Public when the reviewer should be able to open the URL without an invitation. Keep the README, .gitignore and license initialization options off; this package already contains the intended source files and notices.
-3. Create the repository and select **uploading an existing file**, or **Add file → Upload files** in an existing repository.
-4. Extract the delivery ZIP. Open the inner `superconductivity-literature-pipeline` directory and upload its contents at repository root, preserving subdirectories. Include `.github`, `.gitignore` and `web/.env.example`. Do not include your own `.env`, virtual environment, node_modules, generated builds or local datasets.
-5. Review the file paths. `README.md`, `pyproject.toml`, `corpus/`, `supercond_extractor/`, `docs/` and `web/` should be directly at repository root. Commit with `Initial research source release`.
-6. Inspect the main page and **Actions**. The README should render automatically. Wait for the Python/PostgreSQL checks and viewer build to complete before claiming hosted checks have passed. Investigate any failed job rather than treating the workflow file as proof of success.
-7. Edit **About** to set the description and topics. If a stable version link is needed, create a release tagged `v0.2.0` after reviewing its checks.
+For a fresh checkout, replace `/path/to/second-commit.patch` with the actual downloaded patch path:
 
-GitHub's browser uploader accepts at most 100 files per operation and 25 MiB per file. If you add local files beyond the delivered package, check the new count or use multiple uploads/Git.
+```bash
+git clone https://github.com/progML/superconductivity-literature-pipeline.git
+cd superconductivity-literature-pipeline
+git log -1 --oneline
+git apply --check /path/to/second-commit.patch
+git apply /path/to/second-commit.patch
+git diff --stat
+git status --short
+```
 
-## Scope and licensing
+For an existing checkout, first preserve unrelated local work and update with `git pull --ff-only`. The patch is made against the recorded base; if upstream files changed, inspect conflicts instead of forcing an overwrite. Do not apply the patch and copy the update ZIP on top of it: choose one route.
 
-The repository publishes source code. Its data-availability statement remains part of the release. Curated annotations, the original QA benchmark and historical run outputs are not distributed; uploading source does not create them or establish reproduction of manuscript tables.
+Then run the instructions in [validation](validation.md), inspect the changes, and commit with your own Git identity:
 
-The included LICENSE grants no project-wide open-source license. Do not select an additional GitHub license template unless that license has been chosen by the rights holders. Replace the notice only when the intended grant is known. Do not insert a DOI, publication date or repository owner inferred from context.
+```bash
+git add .
+git diff --cached --stat
+git commit -m "Add controlled retrieval and extraction evaluation"
+git push origin master
+```
+
+If the repository still has only the original source-release commit, this is the second commit. Branch protection may require pushing a branch and opening a pull request instead. No force push or history replacement is needed.
+
+## Apply the update archive
+
+Extract the update-only ZIP into the existing repository root, replacing the listed changed files and adding new ones. The archive paths are relative to the repository root: `README.md`, `experiments/`, `configs/`, `docs/`, `tests/` and the other supplied paths should sit beside the existing `pyproject.toml`. Retain existing files that are absent from the update. Do not upload the ZIP as the repository's source file.
+
+For browser-only publication, open **Add file → Upload files**, upload the extracted update contents with their paths, and use the commit message above. GitHub currently accepts up to 100 files per upload and 25 MiB per browser-uploaded file. Check that existing paths are replaced at the correct level; do not introduce an extra outer archive directory.
+
+The first browser upload omitted `.gitignore`, `.github/workflows/ci.yml` and `web/.env.example`; this update restores them. Check their presence explicitly. If hidden files are omitted by the file picker, use **Add file → Create new file** with each exact path and its supplied contents, or use Git/GitHub Desktop. The Git route includes these files in the same second commit. Never upload a private `.env`, credentials, model weights, local gold data, `node_modules` or generated test/build output.
+
+After pushing, inspect the main page, file paths and **Actions**. Wait for both the Python/PostgreSQL job and viewer build to pass before reporting hosted CI success. Local software tests do not assert that GitHub-hosted checks already ran. Create a tag/release such as `v0.3.0` only after reviewing the actual uploaded tree and checks.
+
+## Before sending to a scientific reviewer
+
+Source code and software validation are available. Numerical reproducibility still requires the actual QA100, gold59/subset annotations, fixed corpus/vector provenance, model identity, full newly executed outputs and expert judgments. Follow [experiments](experiments.md) and disclose any differences from historical settings. A software-only release must not be described as a regenerated version of the article tables.
+
+The new extraction comparison is full versus regex. It does not implement the other two Table 7 ablations or Table 8 error/rejection evaluation. Keep that scope explicit when describing which tables are supported.
+
+The included LICENSE grants no project-wide open-source license. Select a different license only when the rights holders have chosen the grant. Data, models, dependencies and source publications retain their respective terms. Do not invent publication identifiers or dates.
 
 ## Official instructions
 
-- [Create a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository)
 - [Upload files](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
 - [Add topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
 - [Licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
 
-The form labels and limits above were checked against GitHub documentation on 2026-11-05.
+Upload limits were checked against GitHub documentation on 2026-11-19.

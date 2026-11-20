@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "superconductivity-literature-pipeline"
-version = "0.2.0"
+version = "0.3.0"
 description = "Companion source for domain-aware extraction and retrieval over superconductivity literature"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -21,10 +21,15 @@ dependencies = ["PyMuPDF==1.26.6", "tqdm==4.70.1"]
 corpus = ["boto3>=1.35,<2", "psycopg2-binary>=2.9,<3", "requests>=2.32,<3"]
 rag = ["boto3>=1.35,<2", "psycopg2-binary>=2.9,<3", "numpy>=1.26,<3", "sentence-transformers>=3.4,<6"]
 api = ["fastapi>=0.115,<1", "uvicorn[standard]>=0.30,<1", "requests>=2.32,<3", "psycopg2-binary>=2.9,<3", "numpy>=1.26,<3"]
+evaluation = ["numpy>=1.26,<3", "requests>=2.32,<3", "psycopg2-binary>=2.9,<3"]
 dev = ["pytest>=8,<10", "httpx>=0.27,<1", "jsonschema>=4.23,<5", "pglast>=6,<9", "ruff>=0.9,<1", "build>=1.2,<2"]
 
 [project.scripts]
 supercond-extract = "supercond_extractor.cli:main"
+supercond-freeze-corpus = "experiments.snapshot:main"
+supercond-qa-run = "experiments.run_qa:main"
+supercond-extraction-run = "experiments.run_extraction:main"
+supercond-evaluate = "experiments.evaluate:main"
 supercond-doctor = "tools.check_environment:main"
 supercond-oai = "corpus.oai_suprcon_sync:main"
 supercond-manifest = "corpus.manifest_parser_sync:main"
@@ -38,7 +43,7 @@ supercond-import-text = "import_text_corpus:main"
 py-modules = ["orchestrator", "search", "rag_api", "review_api", "import_text_corpus"]
 
 [tool.setuptools.packages.find]
-include = ["supercond_extractor*", "corpus*", "tools*"]
+include = ["supercond_extractor*", "corpus*", "tools*", "experiments*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

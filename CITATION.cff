@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the associated manuscript. Final publication metadata was not supplied and should be updated after publication."
 type: software
 title: "Domain-aware superconductivity literature pipeline companion source"
-version: 0.2.0
+version: 0.3.0
 abstract: "Source for arXiv corpus construction, PDF processing, domain-aware material and critical-temperature extraction, structured storage, and metadata-aware dense retrieval. Historical benchmark artifacts are not included."
 authors:
   - family-names: Iorsh

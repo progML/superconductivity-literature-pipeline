@@ -1,6 +1,6 @@
 {
   "comparison": "Python AST ignoring comments and module/function/class docstrings; changes documented in provenance/README.md",
-  "release_version": "0.2.0",
+  "release_version": "0.3.0",
   "modules": [
     {
       "module": "corpus/index_manifest_tars.py",

@@ -5,7 +5,7 @@ Run commands from the repository root with an activated Python 3.11+ virtual env
 ## Install and configure
 
 ```bash
-python -m pip install -e '.[corpus,rag,api,dev]'
+python -m pip install -e '.[corpus,rag,api,evaluation,dev]'
 cp configs/environment.example .env
 ```
 
@@ -122,3 +122,7 @@ supercond-import-text --help
 ```
 
 Generic text corpora are optional extensions and are not the manuscript's superconductivity evaluation set.
+
+## Controlled experiment drivers
+
+The service-backed inspection commands above are distinct from the four-system comparison. Use [experiments.md](experiments.md) for frozen-corpus export, fixed-model QA100, gold59 full/regex extraction, expert review and calculated tables. The new drivers require the actual annotations and source/index snapshot; the local extraction example cannot supply those inputs.

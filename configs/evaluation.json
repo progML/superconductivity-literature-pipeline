@@ -1,0 +1,23 @@
+{
+  "protocol": "supercond-evaluation-v1",
+  "retrieval": {
+    "candidate_limit": 100,
+    "top_k": 10,
+    "max_chunks_per_paper": 2,
+    "rrf_k": 60,
+    "metadata_weight": 0.25,
+    "metadata_fallback_min": 3
+  },
+  "generation": {
+    "model": "qwen2.5:7b-instruct",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "seed": 42
+  },
+  "context": {
+    "max_chars_per_chunk": 1200,
+    "max_total_chars": 12000
+  }
+}
