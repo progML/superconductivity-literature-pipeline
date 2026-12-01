@@ -102,4 +102,4 @@ ruff check .
 
 The lock records the Linux/Python 3.12 software-check environment. Model-backed retrieval requires the separate `rag` profile and model weights. CI defines software tests, a PostgreSQL/pgvector contract test, and the frontend build; its actual GitHub status is available after the repository is uploaded.
 
-[CITATION.cff](CITATION.cff) identifies the authors and associated manuscript. Final publication identifiers are omitted until known. A project-wide open-source license has not been granted in this release; see [LICENSE](LICENSE). Dependencies, model weights, source publications, and datasets retain their respective terms.
+[CITATION.cff](CITATION.cff) identifies the authors and associated manuscript. Final publication identifiers are omitted until known. The project source code is licensed under the [MIT License](LICENSE). Dependencies, model weights, source publications, and datasets retain their respective terms.

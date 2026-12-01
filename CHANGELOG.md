@@ -1,5 +1,9 @@
 # Change log
 
+## Unreleased
+
+Adopted the MIT License for the project source code and aligned Python, viewer and citation metadata and documentation. Third-party components, model weights, publications and datasets retain their respective terms.
+
 ## 0.3.0
 
 Added new, explicitly declared evaluation drivers: one frozen corpus shared by BM25, exact dense search, equal-weight RRF hybrid and hybrid with query-inferred metadata; 100-question generation with one fixed Qwen model/options/prompt; and full extraction versus a context-free regex baseline on gold59. Exported runs bind source/configuration/data/model hashes, actual prompts and contexts, raw answers and per-prediction IDs. Resumption rejects changed inputs and edited outputs.

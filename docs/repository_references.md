@@ -1,6 +1,6 @@
 # Repository design references
 
-These primary sources informed the artifact's organization and review workflow. They are design examples, not software dependencies and not evidence that this release reproduces its paper. No external implementation or license text was copied into the research source.
+These primary sources informed the artifact's organization and review workflow. They are design examples, not software dependencies and not evidence that this release reproduces its paper. No external research implementation was copied into the pipeline. The project uses the standard [MIT license template](https://choosealicense.com/licenses/mit/).
 
 | Reference | Publication or authority | Practice adopted here |
 | --- | --- | --- |

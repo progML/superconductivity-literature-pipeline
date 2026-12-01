@@ -57,7 +57,7 @@ Source code and software validation are available. Numerical reproducibility sti
 
 The new extraction comparison is full versus regex. It does not implement the other two Table 7 ablations or Table 8 error/rejection evaluation. Keep that scope explicit when describing which tables are supported.
 
-The included LICENSE grants no project-wide open-source license. Select a different license only when the rights holders have chosen the grant. Data, models, dependencies and source publications retain their respective terms. Do not invent publication identifiers or dates.
+The project source code is distributed under the MIT License in the root `LICENSE` file. Data, models, dependencies and source publications retain their respective terms. Do not invent publication identifiers or dates.
 
 ## Official instructions
 

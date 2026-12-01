@@ -17,6 +17,7 @@
   "name": "superconductivity-literature-viewer",
   "version": "0.2.0",
   "private": true,
+  "license": "MIT",
   "engines": {
     "node": ">=22.12.0"
   }

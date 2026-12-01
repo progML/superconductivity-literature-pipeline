@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=75", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "superconductivity-literature-pipeline"
 version = "0.3.0"
 description = "Companion source for domain-aware extraction and retrieval over superconductivity literature"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [
   {name = "Ivan Iorsh"},

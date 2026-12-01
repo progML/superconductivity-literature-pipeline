@@ -3,6 +3,7 @@ message: "Please cite the associated manuscript. Final publication metadata was 
 type: software
 title: "Domain-aware superconductivity literature pipeline companion source"
 version: 0.3.0
+license: MIT
 abstract: "Source for arXiv corpus construction, PDF processing, domain-aware material and critical-temperature extraction, structured storage, and metadata-aware dense retrieval. Historical benchmark artifacts are not included."
 authors:
   - family-names: Iorsh
